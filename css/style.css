@@ -1,0 +1,328 @@
+body.music {
+    background-image: url(../images/music.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+body.index{
+    background-image: url(../images/hobbies.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+body.movie{
+     background-image: url(../images/movie.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+body.football{
+     background-image: url(../images/football.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+body.gaming{
+     background-image: url(../images/gaming.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+figure.index{
+    text-align: center;
+    background-color: slategray;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+img.center{
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+h2.welcome{
+    text-align: center;
+    text-decoration: underline;
+    
+}
+
+figure.music{
+    text-align: center;
+    background-color: antiquewhite;
+    font-weight: bold;
+    font-family: sans-serif;
+    
+}
+
+h1.music{
+    font-size: 30px;
+    font-family: sans-serif;
+    
+}
+
+main.index{
+    background-color: slategrey
+}
+
+h3,h4{
+    text-align: center;
+    text-decoration: overline underline;
+    font-family: Creative;
+}
+
+
+figure.gaming{
+    text-align: center;
+    background-color: antiquewhite;
+    font-weight: bold;
+    font-family: sans-serif;
+    
+}
+
+figure.football{
+    text-align: center;
+    background-color: darkgrey;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+figure.movie{
+    text-align: center;
+    background-color: skyblue;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+figcaption {
+    font-family:Geneva;
+    font-weight: bold;
+    color: white;
+}
+
+figcaption span {
+    font-size: 80%;
+    font-style: italic;
+    color: lightgrey;
+}
+
+figure.headphone{
+    background-color: black;
+    width: 300px;
+    padding: 10px;
+    margin: auto;
+}
+
+table{
+	width: 100%;
+	margin: 5% auto;
+	border-collapse: collapse;
+    font-family: Ariel, Helvetica, sans-serif;
+}
+th,td{
+    border:solid black 1px;
+    padding: 0.4em;
+}
+thead {
+    background-color:#C80815;
+    color: white;
+}
+tbody td {
+    text-align: center;
+}
+tbody td:nth-of-type(3){
+    font-style:italic;
+}
+tbody tr:nth-of-type(even){
+    background-color: #DC143C;
+}
+tbody tr:nth-of-type(odd){
+    background-color: #960018;
+}
+tbody tr,th:first-of-type{
+    text-align: center;
+}
+tbody tr:hover
+{
+    background-color: #FF7F50;
+}
+tbody td:hover{
+    background-color: #FF7F50; 
+}
+figcaption.me{
+    text-align: center;
+    font-size: 90%;
+    font-style: italic
+}
+
+figure.me{
+    background: black;
+    width: 150px;
+    padding: 10px;
+    margin: auto;
+}
+caption{
+    background-color: white;
+    font-style: oblique;
+    font-weight: bold;
+}
+
+figcaption.games{
+    color: black;
+    background-color: white;
+    
+}
+section.music{
+    background-color: antiquewhite;
+    font-family:  Ariel, Helvetica, sans-serif;
+}
+section.music h2{
+    text-align: center;
+}
+footer.index {
+  text-align: center;
+  padding: 3px;
+  background-color: slategray;
+  color: black;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+footer.music{
+    text-align: center;
+    padding: 3px;
+    background-color: antiquewhite;
+    font-weight: bold;
+    font-family: sans-serif;
+    
+}
+footer.gaming{
+    text-align: center;
+    padding: 3px;
+    background-color: antiquewhite;
+    font-weight: bold;
+    font-family: sans-serif;
+    
+}
+footer.series{
+    text-align: center;
+    padding: 3px;
+    background-color: skyblue;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+footer.football{
+    text-align-last: center;
+    padding: 3px;
+    background-color: darkgrey;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+figure.topboy{
+    background: black;
+    width: 350px;
+    padding: 10px;
+    margin: auto;
+}
+figure.asake{
+    margin:auto;
+    border-style: dotted;
+    padding: 3px;
+    background-color: black
+}
+section.asake{
+     background-color: antiquewhite;
+    font-family:  Ariel, Helvetica, sans-serif;
+    text-align: center;
+    
+}
+figure.chelsea{
+    text-align-last: center;
+    padding: 3px;
+    background-color: darkgray;
+    margin: auto;
+    width: 350px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+figcaption{
+    color: white;
+    font-style: italic;
+}
+section.topboy{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+section.squad{
+    background-color: white;
+    color: blue;
+    border: dotted;
+}
+section.squad h3{
+    text-align: center;
+    color: black;
+    font-size: 25px;
+    font-family: sans-serif;
+    text-decoration: overline underline;
+}
+figure.squad{
+    background-color: whitesmoke;
+    padding: 4px;
+    width: 500px;
+}
+figure.squad figcaption{
+    text-align: center;
+    color: black;
+}
+section.team{
+    text-align:  center;
+    background-color: white;
+}
+section.tboy{
+    background-color: white;
+    font-family: Ariel, Helvetica, sans-serif;
+}
+section.tboy blockquote{
+     text-transform: full-width;
+    text-align: center;
+}
+a:link{
+    color: #0000CD;
+}
+a:visited{
+    color: rebeccapurple;
+}
+a:hover{
+    text-decoration: none;
+    color: aqua
+}
+a:active{
+    color: darkred;
+    background-color: navy;
+}
+section.tboy h2{
+    text-align: center;
+    text-decoration: underline
+}
+#characters{
+    background-color: white;
+    text-align: center;
+    font-family: Ariel, Helvetica, sans-serif;
+    text-decoration: underline
+    
+}
+#characters ul{
+    list-style-position: inside;
+}
+footer{
+    text-align: center;
+    padding: 3px;
+    font-weight: bold;
+    font-family: sans-serif;
+    
+}
+main{
+    text-align: center;
+}
